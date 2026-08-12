@@ -1,0 +1,90 @@
+[
+  {
+    "base": "https://acikbilim.yok.gov.tr",
+    "status": "gercekten-erisilemez (URLError)",
+    "name": "",
+    "records_metadata_only": 0,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://acikerisim.sakarya.edu.tr",
+    "status": "DSPACE-6-AYAKTA",
+    "name": "Sakarya Üniversitesi Kurumsal Akademik Arsiv",
+    "records_metadata_only": 23784,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://acikerisim.deu.edu.tr",
+    "status": "DSPACE-6-AYAKTA",
+    "name": "DSpace at Dokuz Eylul University",
+    "records_metadata_only": 10838,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://acikerisim.gazi.edu.tr",
+    "status": "gercekten-erisilemez (404)",
+    "name": "",
+    "records_metadata_only": 0,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://acikerisim.akdeniz.edu.tr",
+    "status": "gercekten-erisilemez (URLError)",
+    "name": "",
+    "records_metadata_only": 0,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://acikerisim.cu.edu.tr",
+    "status": "gercekten-erisilemez (URLError)",
+    "name": "",
+    "records_metadata_only": 0,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://acikerisim.ktu.edu.tr",
+    "status": "gercekten-erisilemez (URLError)",
+    "name": "",
+    "records_metadata_only": 0,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://acikerisim.pau.edu.tr",
+    "status": "gercekten-erisilemez (URLError)",
+    "name": "",
+    "records_metadata_only": 0,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://acikerisim.gantep.edu.tr",
+    "status": "gercekten-erisilemez (URLError)",
+    "name": "",
+    "records_metadata_only": 0,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://openaccess.ozyegin.edu.tr",
+    "status": "gercekten-erisilemez (404)",
+    "name": "",
+    "records_metadata_only": 0,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  },
+  {
+    "base": "https://research.sabanciuniv.edu",
+    "status": "gercekten-erisilemez (404)",
+    "name": "",
+    "records_metadata_only": 0,
+    "text_coverage": "OLCULMEDI",
+    "expected_docs": "BILINMIYOR"
+  }
+]
